@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\AccessModifiers\obj\Debug\AccessModifiers.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\AccessModifiers\obj\Debug\AccessModifiers.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\AccessModifiers\bin\Debug\AccessModifiers.exe.config
+D:\prvt\Programming advices\Course No.16\AccessModifiers\bin\Debug\AccessModifiers.exe
+D:\prvt\Programming advices\Course No.16\AccessModifiers\bin\Debug\AccessModifiers.pdb
+D:\prvt\Programming advices\Course No.16\AccessModifiers\obj\Debug\AccessModifiers.exe
+D:\prvt\Programming advices\Course No.16\AccessModifiers\obj\Debug\AccessModifiers.pdb
+D:\prvt\Programming advices\Course No.16\AccessModifiers\obj\Debug\AccessModifiers.exe.config

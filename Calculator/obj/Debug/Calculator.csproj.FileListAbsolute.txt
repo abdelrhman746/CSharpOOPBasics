@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\Calculator\bin\Debug\Calculator.exe.config
+D:\prvt\Programming advices\Course No.16\Calculator\bin\Debug\Calculator.exe
+D:\prvt\Programming advices\Course No.16\Calculator\bin\Debug\Calculator.pdb
+D:\prvt\Programming advices\Course No.16\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Calculator\obj\Debug\Calculator.exe
+D:\prvt\Programming advices\Course No.16\Calculator\obj\Debug\Calculator.pdb
+D:\prvt\Programming advices\Course No.16\Calculator\obj\Debug\Calculator.exe.config

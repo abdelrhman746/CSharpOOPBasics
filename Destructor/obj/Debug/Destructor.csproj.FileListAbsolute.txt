@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\Destructor\bin\Debug\Destructor.exe.config
+D:\prvt\Programming advices\Course No.16\Destructor\bin\Debug\Destructor.exe
+D:\prvt\Programming advices\Course No.16\Destructor\bin\Debug\Destructor.pdb
+D:\prvt\Programming advices\Course No.16\Destructor\obj\Debug\Destructor.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Destructor\obj\Debug\Destructor.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Destructor\obj\Debug\Destructor.exe
+D:\prvt\Programming advices\Course No.16\Destructor\obj\Debug\Destructor.pdb
+D:\prvt\Programming advices\Course No.16\Destructor\obj\Debug\Destructor.exe.config

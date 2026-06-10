@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\Sealed Method\bin\Debug\Sealed Method.exe.config
+D:\prvt\Programming advices\Course No.16\Sealed Method\bin\Debug\Sealed Method.exe
+D:\prvt\Programming advices\Course No.16\Sealed Method\bin\Debug\Sealed Method.pdb
+D:\prvt\Programming advices\Course No.16\Sealed Method\obj\Debug\Sealed Method.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Sealed Method\obj\Debug\Sealed Method.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Sealed Method\obj\Debug\Sealed Method.exe
+D:\prvt\Programming advices\Course No.16\Sealed Method\obj\Debug\Sealed Method.pdb
+D:\prvt\Programming advices\Course No.16\Sealed Method\obj\Debug\Sealed Method.exe.config

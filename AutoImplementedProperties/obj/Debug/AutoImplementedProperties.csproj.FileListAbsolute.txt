@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\bin\Debug\AutoImplementedProperties.exe.config
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\bin\Debug\AutoImplementedProperties.exe
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\bin\Debug\AutoImplementedProperties.pdb
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\obj\Debug\AutoImplementedProperties.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\obj\Debug\AutoImplementedProperties.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\obj\Debug\AutoImplementedProperties.exe
+D:\prvt\Programming advices\Course No.16\AutoImplementedProperties\obj\Debug\AutoImplementedProperties.pdb

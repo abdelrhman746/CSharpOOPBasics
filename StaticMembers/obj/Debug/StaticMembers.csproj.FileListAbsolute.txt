@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\StaticMembers\bin\Debug\StaticMembers.exe.config
+D:\prvt\Programming advices\Course No.16\StaticMembers\bin\Debug\StaticMembers.exe
+D:\prvt\Programming advices\Course No.16\StaticMembers\bin\Debug\StaticMembers.pdb
+D:\prvt\Programming advices\Course No.16\StaticMembers\obj\Debug\StaticMembers.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\StaticMembers\obj\Debug\StaticMembers.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\StaticMembers\obj\Debug\StaticMembers.exe
+D:\prvt\Programming advices\Course No.16\StaticMembers\obj\Debug\StaticMembers.pdb
+D:\prvt\Programming advices\Course No.16\StaticMembers\obj\Debug\StaticMembers.exe.config

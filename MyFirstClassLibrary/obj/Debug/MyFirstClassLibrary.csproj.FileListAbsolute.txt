@@ -1,0 +1,6 @@
+D:\prvt\Programming advices\Course No.16\MyFirstClassLibrary\bin\Debug\MyFirstClassLibrary.dll
+D:\prvt\Programming advices\Course No.16\MyFirstClassLibrary\bin\Debug\MyFirstClassLibrary.pdb
+D:\prvt\Programming advices\Course No.16\MyFirstClassLibrary\obj\Debug\MyFirstClassLibrary.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\MyFirstClassLibrary\obj\Debug\MyFirstClassLibrary.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\MyFirstClassLibrary\obj\Debug\MyFirstClassLibrary.dll
+D:\prvt\Programming advices\Course No.16\MyFirstClassLibrary\obj\Debug\MyFirstClassLibrary.pdb

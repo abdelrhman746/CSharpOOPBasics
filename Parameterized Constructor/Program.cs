@@ -1,0 +1,36 @@
+﻿using System;
+
+class clsPerson
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+
+    public int Age { get; set; }
+
+    public clsPerson(int Id, string Name, short Age)
+    {
+        this.Id = Id;
+        this.Name = Name;
+        this.Age = Age;
+    }
+
+}
+
+namespace Parameterized_Constructor
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+
+
+            clsPerson Person1 = new clsPerson(10, "Abdelrhman Fawzy", 30);
+
+            Console.WriteLine("Id:= {0} ", Person1.Id);
+            Console.WriteLine("Name:= {0} ", Person1.Name);
+            Console.WriteLine("Age:= {0} ", Person1.Age);
+
+            Console.ReadKey();
+        }
+    }
+}

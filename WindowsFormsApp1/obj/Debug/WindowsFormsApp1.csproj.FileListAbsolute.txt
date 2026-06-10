@@ -1,0 +1,14 @@
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\bin\Debug\MyFirstClassLibrary.dll
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\bin\Debug\MyFirstClassLibrary.pdb
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsF.A1EEDF9B.Up2Date
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\prvt\Programming advices\Course No.16\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config

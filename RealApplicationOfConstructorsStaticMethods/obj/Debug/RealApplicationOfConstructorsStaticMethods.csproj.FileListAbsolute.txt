@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\obj\Debug\RealApplicationOfConstructorsStaticMethods.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\obj\Debug\RealApplicationOfConstructorsStaticMethods.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\bin\Debug\RealApplicationOfConstructorsStaticMethods.exe.config
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\bin\Debug\RealApplicationOfConstructorsStaticMethods.exe
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\bin\Debug\RealApplicationOfConstructorsStaticMethods.pdb
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\obj\Debug\RealApplicationOfConstructorsStaticMethods.exe
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\obj\Debug\RealApplicationOfConstructorsStaticMethods.pdb
+D:\prvt\Programming advices\Course No.16\RealApplicationOfConstructorsStaticMethods\obj\Debug\RealApplicationOfConstructorsStaticMethods.exe.config

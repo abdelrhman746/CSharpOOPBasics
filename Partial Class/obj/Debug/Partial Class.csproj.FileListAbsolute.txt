@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\Partial Class\bin\Debug\Partial Class.exe.config
+D:\prvt\Programming advices\Course No.16\Partial Class\bin\Debug\Partial Class.exe
+D:\prvt\Programming advices\Course No.16\Partial Class\bin\Debug\Partial Class.pdb
+D:\prvt\Programming advices\Course No.16\Partial Class\obj\Debug\Partial Class.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Partial Class\obj\Debug\Partial Class.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Partial Class\obj\Debug\Partial Class.exe
+D:\prvt\Programming advices\Course No.16\Partial Class\obj\Debug\Partial Class.pdb
+D:\prvt\Programming advices\Course No.16\Partial Class\obj\Debug\Partial Class.exe.config

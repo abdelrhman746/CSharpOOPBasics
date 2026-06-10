@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\Composition\bin\Debug\Composition.exe.config
+D:\prvt\Programming advices\Course No.16\Composition\bin\Debug\Composition.exe
+D:\prvt\Programming advices\Course No.16\Composition\bin\Debug\Composition.pdb
+D:\prvt\Programming advices\Course No.16\Composition\obj\Debug\Composition.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Composition\obj\Debug\Composition.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Composition\obj\Debug\Composition.exe
+D:\prvt\Programming advices\Course No.16\Composition\obj\Debug\Composition.pdb

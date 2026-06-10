@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\bin\Debug\Parameterized Constructor.exe.config
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\bin\Debug\Parameterized Constructor.exe
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\bin\Debug\Parameterized Constructor.pdb
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\obj\Debug\Parameterized Constructor.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\obj\Debug\Parameterized Constructor.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\obj\Debug\Parameterized Constructor.exe
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\obj\Debug\Parameterized Constructor.pdb
+D:\prvt\Programming advices\Course No.16\Parameterized Constructor\obj\Debug\Parameterized Constructor.exe.config

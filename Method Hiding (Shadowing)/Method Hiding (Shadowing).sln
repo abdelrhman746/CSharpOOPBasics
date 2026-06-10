@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Method Hiding (Shadowing)", "Method Hiding (Shadowing).csproj", "{EF95AF98-29AA-4093-8C96-1A5184235C70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF95AF98-29AA-4093-8C96-1A5184235C70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF95AF98-29AA-4093-8C96-1A5184235C70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF95AF98-29AA-4093-8C96-1A5184235C70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF95AF98-29AA-4093-8C96-1A5184235C70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85A6F342-4B3A-4C00-89F5-8878844D13F2}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\Private Constructor\bin\Debug\Private Constructor.exe.config
+D:\prvt\Programming advices\Course No.16\Private Constructor\bin\Debug\Private Constructor.exe
+D:\prvt\Programming advices\Course No.16\Private Constructor\bin\Debug\Private Constructor.pdb
+D:\prvt\Programming advices\Course No.16\Private Constructor\obj\Debug\Private Constructor.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Private Constructor\obj\Debug\Private Constructor.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Private Constructor\obj\Debug\Private Constructor.exe
+D:\prvt\Programming advices\Course No.16\Private Constructor\obj\Debug\Private Constructor.pdb

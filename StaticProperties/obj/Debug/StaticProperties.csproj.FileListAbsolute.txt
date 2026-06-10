@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\StaticProperties\bin\Debug\StaticProperties.exe.config
+D:\prvt\Programming advices\Course No.16\StaticProperties\bin\Debug\StaticProperties.exe
+D:\prvt\Programming advices\Course No.16\StaticProperties\bin\Debug\StaticProperties.pdb
+D:\prvt\Programming advices\Course No.16\StaticProperties\obj\Debug\StaticProperties.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\StaticProperties\obj\Debug\StaticProperties.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\StaticProperties\obj\Debug\StaticProperties.exe
+D:\prvt\Programming advices\Course No.16\StaticProperties\obj\Debug\StaticProperties.pdb
+D:\prvt\Programming advices\Course No.16\StaticProperties\obj\Debug\StaticProperties.exe.config

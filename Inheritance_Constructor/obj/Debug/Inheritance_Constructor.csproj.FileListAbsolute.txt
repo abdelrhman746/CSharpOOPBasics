@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\bin\Debug\Inheritance_Constructor.exe.config
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\bin\Debug\Inheritance_Constructor.exe
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\bin\Debug\Inheritance_Constructor.pdb
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\obj\Debug\Inheritance_Constructor.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\obj\Debug\Inheritance_Constructor.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\obj\Debug\Inheritance_Constructor.exe
+D:\prvt\Programming advices\Course No.16\Inheritance_Constructor\obj\Debug\Inheritance_Constructor.pdb

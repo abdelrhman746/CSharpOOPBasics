@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\AbstractClass\bin\Debug\AbstractClass.exe.config
+D:\prvt\Programming advices\Course No.16\AbstractClass\bin\Debug\AbstractClass.exe
+D:\prvt\Programming advices\Course No.16\AbstractClass\bin\Debug\AbstractClass.pdb
+D:\prvt\Programming advices\Course No.16\AbstractClass\obj\Debug\AbstractClass.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\AbstractClass\obj\Debug\AbstractClass.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\AbstractClass\obj\Debug\AbstractClass.exe
+D:\prvt\Programming advices\Course No.16\AbstractClass\obj\Debug\AbstractClass.pdb

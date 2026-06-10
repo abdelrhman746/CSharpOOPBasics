@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\Nested Classes\bin\Debug\Nested Classes.exe.config
+D:\prvt\Programming advices\Course No.16\Nested Classes\bin\Debug\Nested Classes.exe
+D:\prvt\Programming advices\Course No.16\Nested Classes\bin\Debug\Nested Classes.pdb
+D:\prvt\Programming advices\Course No.16\Nested Classes\obj\Debug\Nested Classes.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Nested Classes\obj\Debug\Nested Classes.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Nested Classes\obj\Debug\Nested Classes.exe
+D:\prvt\Programming advices\Course No.16\Nested Classes\obj\Debug\Nested Classes.pdb

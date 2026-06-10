@@ -1,0 +1,11 @@
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\obj\Debug\TestMyFirstClassLibraryProject.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\obj\Debug\TestMyFirstClassLibraryProject.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\bin\Debug\TestMyFirstClassLibraryProject.exe.config
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\bin\Debug\TestMyFirstClassLibraryProject.exe
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\bin\Debug\TestMyFirstClassLibraryProject.pdb
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\obj\Debug\TestMyFirstClassLibraryProject.exe
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\obj\Debug\TestMyFirstClassLibraryProject.pdb
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\bin\Debug\MyFirstClassLibrary.dll
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\bin\Debug\MyFirstClassLibrary.pdb
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\obj\Debug\TestMyFirstClassLibraryProject.exe.config
+D:\prvt\Programming advices\Course No.16\TestMyFirstClassLibraryProject\obj\Debug\TestMyFi.147365BD.Up2Date

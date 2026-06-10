@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\bin\Debug\Hierarical Inheritance.exe.config
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\bin\Debug\Hierarical Inheritance.exe
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\bin\Debug\Hierarical Inheritance.pdb
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\obj\Debug\Hierarical Inheritance.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\obj\Debug\Hierarical Inheritance.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\obj\Debug\Hierarical Inheritance.exe
+D:\prvt\Programming advices\Course No.16\Hierarical Inheritance\obj\Debug\Hierarical Inheritance.pdb

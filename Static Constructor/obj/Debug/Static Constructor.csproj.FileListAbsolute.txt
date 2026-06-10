@@ -1,0 +1,7 @@
+D:\prvt\Programming advices\Course No.16\Static Constructor\bin\Debug\Static Constructor.exe.config
+D:\prvt\Programming advices\Course No.16\Static Constructor\bin\Debug\Static Constructor.exe
+D:\prvt\Programming advices\Course No.16\Static Constructor\bin\Debug\Static Constructor.pdb
+D:\prvt\Programming advices\Course No.16\Static Constructor\obj\Debug\Static Constructor.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Static Constructor\obj\Debug\Static Constructor.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Static Constructor\obj\Debug\Static Constructor.exe
+D:\prvt\Programming advices\Course No.16\Static Constructor\obj\Debug\Static Constructor.pdb

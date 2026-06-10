@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\bin\Debug\Interface_MultipleImpelementation.exe.config
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\bin\Debug\Interface_MultipleImpelementation.exe
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\bin\Debug\Interface_MultipleImpelementation.pdb
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\obj\Debug\Interface_MultipleImpelementation.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\obj\Debug\Interface_MultipleImpelementation.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\obj\Debug\Interface_MultipleImpelementation.exe
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\obj\Debug\Interface_MultipleImpelementation.pdb
+D:\prvt\Programming advices\Course No.16\Interface_MultipleImpelementation\obj\Debug\Interface_MultipleImpelementation.exe.config

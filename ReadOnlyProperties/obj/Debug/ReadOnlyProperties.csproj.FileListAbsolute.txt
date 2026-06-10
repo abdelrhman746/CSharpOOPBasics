@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\bin\Debug\ReadOnlyProperties.exe.config
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\bin\Debug\ReadOnlyProperties.exe
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\bin\Debug\ReadOnlyProperties.pdb
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\obj\Debug\ReadOnlyProperties.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\obj\Debug\ReadOnlyProperties.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\obj\Debug\ReadOnlyProperties.exe
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\obj\Debug\ReadOnlyProperties.pdb
+D:\prvt\Programming advices\Course No.16\ReadOnlyProperties\obj\Debug\ReadOnlyProperties.exe.config

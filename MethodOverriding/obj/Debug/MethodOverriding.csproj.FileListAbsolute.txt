@@ -1,0 +1,8 @@
+D:\prvt\Programming advices\Course No.16\MethodOverriding\obj\Debug\MethodOverriding.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.16\MethodOverriding\obj\Debug\MethodOverriding.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.16\MethodOverriding\bin\Debug\MethodOverriding.exe.config
+D:\prvt\Programming advices\Course No.16\MethodOverriding\bin\Debug\MethodOverriding.exe
+D:\prvt\Programming advices\Course No.16\MethodOverriding\bin\Debug\MethodOverriding.pdb
+D:\prvt\Programming advices\Course No.16\MethodOverriding\obj\Debug\MethodOverriding.exe
+D:\prvt\Programming advices\Course No.16\MethodOverriding\obj\Debug\MethodOverriding.pdb
+D:\prvt\Programming advices\Course No.16\MethodOverriding\obj\Debug\MethodOverriding.exe.config
